@@ -1,0 +1,8 @@
+{
+  "name": "Nova - Personal AI Assistant",
+  "description": "A high-performance AI assistant featuring real-time chat, multimodal reasoning, and high-fidelity image generation powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
